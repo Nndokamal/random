@@ -1,0 +1,4 @@
+#!/bin/bash
+g++ $1 -o "${1%.cpp}.out"
+"./${1%.cpp}.out"
+rm "./${1%.cpp}.out"
