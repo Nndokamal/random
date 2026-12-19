@@ -1,4 +1,8 @@
 #!/bin/bash
-g++ $1 -ggdb -O2 -DNDEBUG -pedantic-errors -Wall -Weffc++ -Wextra -Wconversion -Wsign-conversion -Werror -o "${1%.cpp}.out"
-"./${1%.cpp}.out"
-rm "./${1%.cpp}.out"
+# g++ $1 -ggdb -O2 -DNDEBUG -pedantic-errors -Wall -Weffc++ -Wextra -Wconversion -Wsign-conversion -Werror -o "${1%.cpp}.out"
+# "./${1%.cpp}.out"
+# rm "./${1%.cpp}.out"
+
+g++ "$@" -ggdb -O2 -DNDEBUG -pedantic-errors -Wall -Weffc++ -Wextra -Wconversion -Wsign-conversion -Werror -o program.out
+./program.out
+rm -f program.out

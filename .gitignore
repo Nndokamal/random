@@ -3,5 +3,6 @@
 *.java
 *.c
 *.cpp
+*.py
 .idea/
 .vscode/
