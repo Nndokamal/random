@@ -1,4 +1,4 @@
 #!/bin/bash
-gcc $1 -o "${1%.c}.out"
-"./${1%.c}.out"
-rm "./${1%.c}.out"
+gcc $1 -o program.out
+./program.out
+rm ./program.out

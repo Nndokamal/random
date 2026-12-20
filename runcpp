@@ -5,4 +5,4 @@
 
 g++ "$@" -ggdb -O2 -DNDEBUG -pedantic-errors -Wall -Weffc++ -Wextra -Wconversion -Wsign-conversion -Werror -o program.out
 ./program.out
-rm -f program.out
+rm program.out
