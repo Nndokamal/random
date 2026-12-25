@@ -2,6 +2,7 @@
 *.out
 *.java
 *.c
+*.h
 *.cpp
 *.py
 *.md
